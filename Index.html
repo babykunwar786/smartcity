@@ -27,13 +27,13 @@
             </div>
             <div class="headerright">
                 <ul>
-                    <li><a href="">overview</a></li>
-                    <li><a href="">project highlights</a></li>
-                    <li><a href="">site plan</a></li>
-                    <li><a href="">location</a></li>
-                    <li><a href="">price list</a></li>
-                    <li><a href="">gallery</a></li>
-                    <li><a href="">contact us</a></li>
+                    <li><a href="#overview">overview</a></li>
+                    <li><a href="#highlights">project highlights</a></li>
+                    <li><a href="#site-plan">site plan</a></li>
+                    <li><a href="#location">location</a></li>
+                    <li><a href="#price-list">price list</a></li>
+                    <li><a href="#gallery">gallery</a></li>
+                    <li><a href="#contact">contact us</a></li>
 
 
                     <span>Book Online</span>
@@ -46,7 +46,7 @@
         </div>
     </header>
 
-    <section class="banner">
+    <section class="banner" id="overview">
         <figure>
 
             <img src="https://smartcitymohaliplots.realtynivesh.com/img/banner4.jpg" width="100%" />
@@ -84,7 +84,7 @@
         </div>
 
     </section>
-    <section>
+    <section >
         <div class="project1">
             <div class="project-img">
                 <figure>
@@ -232,7 +232,7 @@
 
             </div>
 
-            <div class="price-list">PRICE LIST</div>
+            <div class="price-list" id="price-list">PRICE LIST</div>
             <hr>
             <div class="price-text">AVAIL LIMITED PERIOD OFFERS</div>
             <div class="offer">
@@ -285,7 +285,7 @@
             </div>
 
 
-            <div class="smartcitys">
+            <div class="smartcitys" id="highlights">
 
                 <div class="smartcity-mains">
                     <img src="images of smartcity/download (1).png" alt="">
@@ -349,7 +349,7 @@
     </section>
 
 
-    <section class="book">
+    <section class="book"  id="location">
         <div class="booksite">
             <div class="book-main">Book Site Visit</div>
 
@@ -369,7 +369,7 @@
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
             </div>
-            <div class="site-plan">SITE PLAN</div>
+            <div class="site-plan" id="site-plan">SITE PLAN</div>
             <div class="plan-cont">Adj. Bharat Petrol Pump, Near Upcoming Aerocity Extension, Mohali</div>
 
             <div class="compass-img">
@@ -388,7 +388,7 @@
     </section>
 
 
-    <section class="livemap">
+    <section class="livemap" >
         <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1831747.8113234723!2d70.59153015625!3d26.27358999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418c37b277d1c3%3A0x1412272be9646840!2sWsCube%20Tech%20%7C%20Digital%20Marketing%2C%20Data%20Analytics%20%26%20Web%20Development%20Courses%20in%20Jodhpur!5e0!3m2!1sen!2sin!4v1756896702331!5m2!1sen!2sin"
             width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
@@ -538,7 +538,7 @@
             <br>
 
 
-            <div class="landmarks-main">PROJECT GALLERY</diV>
+            <div class="landmarks-main" id="gallery">PROJECT GALLERY</diV>
             <div class="gallery">
                 <img src="images of smartcity/1 (1).jpeg">
                 <img src="images of smartcity/2.jpeg" alt="">
@@ -599,7 +599,7 @@
         </div>
     </section>
 
-    <section class="footer">
+    <section class="footer" id="contact">
         <div class="footer-main">
             <div class="special-offer">SPECIAL LAUNCH OFFERS ON
                 <p>LIMITED INVENTORY</p>
@@ -620,34 +620,34 @@
 
 
 </body>
-<script>
-    let allQuestion = document.querySelectorAll(".LANDMARKS-fqa h3")
+<script src="custom.js">
+    // let allQuestion = document.querySelectorAll(".LANDMARKS-fqa h3")
 
-    allQuestion.forEach((question, index) => {
-        question.addEventListener("click", () => {
-            allQuestion.forEach((q, i) => { 
-                if (i != index) {
-                    q.firstElementChild.innerHTML = '+'
-                    q.nextElementSibling.classList.remove("ansShow")
-                }
-            })
+    // allQuestion.forEach((question, index) => {
+    //     question.addEventListener("click", () => {
+    //         allQuestion.forEach((q, i) => { 
+    //             if (i != index) {
+    //                 q.firstElementChild.innerHTML = '+'
+    //                 q.nextElementSibling.classList.remove("ansShow")
+    //             }
+    //         })
 
 
       
-            if (question.firstElementChild.innerHTML == "+") {
+    //         if (question.firstElementChild.innerHTML == "+") {
                 
                 
-                question.firstElementChild.innerHTML = "-"
+    //             question.firstElementChild.innerHTML = "-"
 
 
-            }
-            else { question.firstElementChild.innerHTML = '+' }
+    //         }
+    //         else { question.firstElementChild.innerHTML = '+' }
 
-            question.nextElementSibling.classList.toggle("ansShow")
+    //         question.nextElementSibling.classList.toggle("ansShow")
 
 
-        })
-    })
+    //     })
+    // })
 </script>
 
 </html>
